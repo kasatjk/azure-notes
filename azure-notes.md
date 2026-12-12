@@ -30,27 +30,8 @@
 2. **PaaS** - *platform as a service* - env for dev
 3. **IaaS** - *infrastructure as a service* - servers, network, storage
 
-### Practice 1
+### Scalability
 
-| Service | Model |
+| Vertical | Horizontal |
 | :--- | :--- |
-| Zoom | SaaS |
-| Microsoft 365 | SaaS |
-| Google App Engine | PaaS |
-| DigitalOcean Droplets | IaaS |
-| Azure Virtual Machines | IaaS |
-| Salesforce CRM | SaaS |
-| Heroku | PaaS |
-| Amazon RDS | PaaS |
-| Gmail | SaaS |
-| Azure App Service | PaaS |
-| AWS Lambda | PaaS |
-| Dropbox | SaaS |
-| Google Compute Engine | IaaS |
-| Shopify | SaaS |
-| Google Workspace | SaaS |
-| Azure Container Apps | PaaS |
-| Amazon S3 | IaaS |
-| Slack | SaaS |
-| Render | PaaS |
-| Canva | SaaS |
+| Increasing capacity of the existing services (+RAM, CPUs, etc) | Adding more resources like VMs to spread out the workload |
