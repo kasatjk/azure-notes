@@ -23,3 +23,9 @@ Public|Private|Hybrid|Multicloud
 -|-|-|-
 Azure, AWS, GCP|Azure Stack|Public + Private|Combination (e.g. Azure + Google)
 Infrastructure shared with provider, easy scalability|Owned local infrastructure, more control and reqs|Combination of both, versatile load distribution|A combination of cloud solutions based on different providers
+
+### Cloud service models
+
+1. **SaaS** - *software as a service* - complete app
+2. **PaaS** - *platform as a service* - env for dev
+3. **IaaS** - *infrastructure as a service* - servers, network, storage
