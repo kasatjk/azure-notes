@@ -35,3 +35,15 @@
 | Vertical | Horizontal |
 | :--- | :--- |
 | Increasing capacity of the existing services (+RAM, CPUs, etc) | Adding more resources like VMs to spread out the workload |
+
+## 17/12/2026
+
+### Definitions
+
+- **Subscription** is a tariff plan which returns access to resource for regular payments.
+- **Resource group** is a group of resources that can work together to provide computing power and storage.
+- **Resources** are DBs, docker containers, functions, networks, etc.
+- **Region** is a geographical zone with a datacenter in it (eg Europe, datacenter in Frankfurt, Germany).
+- **Region pair** is a pair of geographically distant resources (datacenters) which Azure connects to each other for better reliability.
+- **Azure Sovereign Region** is a private, restricted region that is made for private organizations and governments. For example: China, US gov.
+- **Virtual machine** is an emulation of a computer system inside your OS that uses physical hardware power and has a separate OS.
